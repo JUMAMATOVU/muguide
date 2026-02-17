@@ -1,0 +1,7 @@
+{
+  "name": "Compass Finder",
+  "description": "Your ultimate campus companion: discover local businesses, campus news, events, and find your way with our interactive campus map.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
